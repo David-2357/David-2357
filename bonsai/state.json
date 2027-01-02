@@ -4,7 +4,7 @@
   "kind": "user",
   "seed": "f9b64f24aaa3cd8b",
   "planted": "2024-02-29",
-  "last_grown": "2026-12-31",
+  "last_grown": "2027-01-01",
   "trunk": {
     "height": 12,
     "girth": 3,
@@ -33,19 +33,19 @@
       "side": "left",
       "length": 7,
       "pad": 4,
-      "commits_total": 291,
+      "commits_total": 292,
       "pruned": null
     },
     {
-      "repo_id": "R_kgDOORIrXQ",
-      "name": "personal-reviews-app",
-      "lang": "TypeScript",
-      "color": "#3178c6",
+      "repo_id": "R_kgDOWqRXgA",
+      "name": "Time_is_Gold",
+      "lang": "Dart",
+      "color": "#00B4AB",
       "anchor": 3,
       "side": "right",
-      "length": 3,
+      "length": 1,
       "pad": 3,
-      "commits_total": 1,
+      "commits_total": 4,
       "pruned": null
     },
     {
@@ -93,7 +93,7 @@
       "side": "right",
       "length": 7,
       "pad": 4,
-      "commits_total": 288,
+      "commits_total": 291,
       "pruned": null
     },
     {
@@ -129,6 +129,15 @@
       "R_kgDOLZo06w": 5,
       "R_kgDOORIrXQ": 1,
       "R_kgDOQNRmpw": 6
+    },
+    "2026": {
+      "R_kgDOLZo06w": 290,
+      "R_kgDOQNRmpw": 5,
+      "R_kgDORVS7MA": 291,
+      "R_kgDOSejpCw": 182,
+      "R_kgDOTlVv-w": 5,
+      "R_kgDOVw_32g": 288,
+      "R_kgDOWOHIwQ": 26
     }
   },
   "history": [
@@ -275,24 +284,30 @@
     {
       "date": "2026-12-27",
       "cells_added": 1
+    },
+    {
+      "date": "2027-01-01",
+      "cells_added": 1
     }
   ],
   "vitals": {
     "phase": "growing",
-    "streak_days": 6,
+    "streak_days": 7,
     "idle_days": 0,
-    "commits_total": 1135,
+    "commits_total": 1143,
     "stars_total": 14,
-    "public_repos": 18,
+    "public_repos": 19,
     "activity_28d": {
       "R_kgDOLZo06w": 0,
-      "R_kgDOORIrXQ": 0,
-      "R_kgDORVS7MA": 1,
+      "R_kgDORVS7MA": 2,
       "R_kgDOSejpCw": 0,
       "R_kgDOTlVv-w": 4,
-      "R_kgDOVw_32g": 159,
-      "R_kgDOWOHIwQ": 26
+      "R_kgDOVw_32g": 162,
+      "R_kgDOWOHIwQ": 26,
+      "R_kgDOWqRXgA": 4
     },
-    "grew": {}
+    "grew": {
+      "R_kgDOWqRXgA": 1
+    }
   }
 }
